@@ -5,41 +5,52 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MRY Games</title>
 <meta name="description" content="MRY Games – bağımsız mobil oyun stüdyosu. İnecek Var!, Wordmora, Cargo Network.">
+<link rel="icon" href="icons/mry.png">
 <style>
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#141432;color:#fff;line-height:1.5}
-  .wrap{max-width:900px;margin:0 auto;padding:48px 20px}
-  h1{font-size:44px;margin:0;letter-spacing:2px;background:linear-gradient(90deg,#7B3CFF,#FF3CAC);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .alt{color:#c9c6e6;margin:6px 0 40px}
-  .kart{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px;margin-bottom:18px}
-  .kart h2{margin:0 0 6px;font-size:22px}
-  .kart p{margin:0 0 14px;color:#d8d6ee}
-  .btn{display:inline-block;padding:10px 18px;border-radius:12px;background:#FFD600;color:#141432;font-weight:700;text-decoration:none}
-  .yakinda{display:inline-block;padding:8px 14px;border-radius:12px;border:1px solid #7B3CFF;color:#c9b8ff;font-weight:600}
-  footer{margin-top:40px;color:#9a97bd;font-size:14px}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0f0f26;color:#fff}
+  .ust{background:radial-gradient(1200px 400px at 20% -10%,rgba(123,60,255,.35),transparent),radial-gradient(900px 300px at 90% 0%,rgba(255,60,172,.22),transparent)}
+  .wrap{max-width:1000px;margin:0 auto;padding:40px 24px}
+  .marka{display:flex;align-items:center;gap:18px}
+  .marka img{width:72px;height:72px}
+  .marka h1{margin:0;font-size:38px;letter-spacing:3px}
+  .marka p{margin:4px 0 0;color:#b9b6dd}
+  h2{font-size:22px;font-weight:600;margin:44px 0 22px}
+  .izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:28px}
+  .oyun{display:block;text-decoration:none;color:#fff}
+  .oyun img{width:100%;aspect-ratio:1;border-radius:22%;object-fit:cover;box-shadow:0 10px 24px rgba(0,0,0,.45);transition:transform .15s}
+  a.oyun:hover img{transform:translateY(-4px)}
+  .ad{margin:12px 2px 4px;font-size:16px;font-weight:600}
+  .etiket{margin:0 2px;font-size:13px;color:#9a97bd}
+  .etiket.play{color:#4fd47a}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);color:#8e8bb3;font-size:14px;line-height:1.8}
   footer a{color:#c9b8ff}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>MRY GAMES</h1>
-  <p class="alt">Bağımsız mobil oyun stüdyosu · Independent mobile game studio</p>
-
-  <div class="kart">
-    <h2>🚐 İnecek Var!</h2>
-    <p>İstanbul'un dolmuş oyunu: yolcu al, trafikte makas at, EDS'ye yakalanmadan finişe yetiş.<br>Istanbul minibus driving game.</p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.inecekvar.dolmus">Google Play'de indir</a>
+<div class="ust"><div class="wrap">
+  <div class="marka">
+    <img src="icons/mry.png" alt="MRY Games">
+    <div><h1>MRY GAMES</h1><p>Bağımsız mobil oyun stüdyosu · Independent mobile game studio</p></div>
   </div>
 
-  <div class="kart">
-    <h2>📖 Wordmora</h2>
-    <p>Her kelimenin son harfi, yenisinin ilk harfi! 10.000 bölümlük keyifli bir kelime macerası.</p>
-    <span class="yakinda">Çok yakında · Coming soon</span>
-  </div>
-
-  <div class="kart">
-    <h2>🚚 Cargo Network</h2>
-    <p>Kapı kapı kargodan şehirler arası TIR seferine! Şirketini büyüttüğün eğlenceli bir kargo ve lojistik oyunu.</p>
-    <span class="yakinda">Çok yakında · Coming soon</span>
+  <h2>MRY Games tarafından sunulan oyunlar</h2>
+  <div class="izgara">
+    <a class="oyun" href="https://play.google.com/store/apps/details?id=com.inecekvar.dolmus">
+      <img src="icons/inecekvar.png" alt="İnecek Var!">
+      <div class="ad">İnecek Var!</div>
+      <div class="etiket play">▶ Google Play'de</div>
+    </a>
+    <div class="oyun">
+      <img src="icons/wordmora.png" alt="Wordmora">
+      <div class="ad">Wordmora</div>
+      <div class="etiket">Çok yakında</div>
+    </div>
+    <div class="oyun">
+      <img src="icons/cargonetwork.png" alt="Cargo Network">
+      <div class="ad">Cargo Network</div>
+      <div class="etiket">Çok yakında</div>
+    </div>
   </div>
 
   <footer>
@@ -48,6 +59,6 @@
     <a href="https://sites.google.com/view/inecekvar-gizlilik/veri-silme">Veri Silme / Data Deletion</a><br>
     © 2026 MRY Games
   </footer>
-</div>
+</div></div>
 </body>
 </html>
